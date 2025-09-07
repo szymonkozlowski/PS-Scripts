@@ -28,6 +28,17 @@ A collection of Adobe Creative Suite automation scripts for Photoshop and Illust
 - **Purpose**: Exports all smart objects from a Photoshop document
 - **Use Case**: Extracting smart object content for reuse or modification
 
+#### `list-all-files/`
+- **File**: `list-all-files.jsx`
+- **Purpose**: Recursively scans a folder and exports image metadata to a CSV
+- **Features**:
+  - Recurses through subfolders
+  - Supports PSD, PSB, TIFF, JPEG, PNG, GIF, BMP, WEBP
+  - Captures filename, file size, width, height, aspect ratio, PPI, file type, bit depth, color space
+  - Skips unsupported files and continues on errors
+- **Use Case**: Auditing large image libraries, preparing inventories, QA checks, or migration planning
+- **How to Use**: Run in Photoshop, choose a source folder and a destination CSV file when prompted
+
 #### `save all psds from a folder as png/`
 - **File**: `save all psds from a folder as png.jsx`
 - **Purpose**: Converts all PSD files in a folder to PNG format
