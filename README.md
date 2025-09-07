@@ -44,6 +44,23 @@ A collection of Adobe Creative Suite automation scripts for Photoshop and Illust
 - **Purpose**: Converts all PSD files in a folder to PNG format
 - **Use Case**: Batch conversion of Photoshop files for web or sharing
 
+#### `save open file as png/`
+- **File**: `save open file as png.jsx`
+- **Purpose**: Saves the currently active document as a PNG next to the original file
+- **Notes**:
+  - Overwrites existing file if present
+  - Requires the document to be saved (has a file path)
+  - PNG is saved non-interlaced
+
+#### `save open file as jpg/`
+- **File**: `save open file as jpg.jsx`
+- **Purpose**: Saves the currently active document as a high-quality JPEG next to the original file
+- **Notes**:
+  - Overwrites existing file if present
+  - Requires the document to be saved (has a file path)
+  - Uses quality 12, Baseline (Standard), embeds color profile
+  - Temporarily converts to 8-bit RGB if needed for JPEG, then attempts to restore original mode/bit depth
+
 ### 🖼️ Illustrator Scripts
 
 #### `batch-embed-all-links-illustrator/`
